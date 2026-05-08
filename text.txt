@@ -1,0 +1,7 @@
+BOT_TOKEN=8757176401:AAHiHonxtFxyeI57UNDWv0HmIOze43xqavk
+MONGODB_URI=mongodb+srv://nittukhatripvt_db_user:<db_password>@cluster0.hpsuewn.mongodb.net/?appName=Cluster0
+DATABASE_NAME=mogodb
+API_URL=https://your-api-domain.com
+API_KEY=8757176401:AAHiHonxtFxyeI57UNDWv0HmIOze43xqavk
+ADMIN_IDS=7789694239
+```
